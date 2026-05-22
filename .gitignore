@@ -1,0 +1,37 @@
+# Build output
+x64/
+Debug/
+Release/
+*.dll
+*.pdb
+*.exp
+*.ilk
+*.iobj
+*.ipdb
+*.obj
+*.tlog
+*.log
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor
+*.swp
+*~
+
+# NOTE: contrib/minhook/*.lib are committed deliberately. They are the prebuilt
+# MinHook static libs the project links against, not build output of this repo.
+!contrib/minhook/*.lib
