@@ -43,6 +43,17 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\util.cpp" />
+    <ClCompile Include="src\state.cpp" />
+    <ClCompile Include="src\output.cpp" />
+    <ClCompile Include="src\hooks.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\util.h" />
+    <ClInclude Include="src\state.h" />
+    <ClInclude Include="src\output.h" />
+    <ClInclude Include="src\hooks.h" />
+    <ClInclude Include="src\minhook.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
